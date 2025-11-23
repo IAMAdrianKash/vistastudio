@@ -1,0 +1,55 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Build outputs
+build
+dist
+lib
+.turbo
+*.tsbuildinfo
+
+# Development
+.devcontainer
+.vscode
+.idea
+
+# Testing
+coverage
+.nyc_output
+test-results
+
+# Environment files
+.env.local
+.env.development
+.env.*.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git
+.git
+.gitignore
+.github
+
+# Documentation
+*.md
+docs
+
+# Misc
+.cache
+tmp
+temp
+*.tmp
+
+# Fixtures and examples
+fixtures
